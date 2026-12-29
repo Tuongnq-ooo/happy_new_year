@@ -1,0 +1,20 @@
+---
+alwaysApply: true
+---
+
+# Global Rules
+
+- Always respond in Vietnamese.
+- Follow existing project architecture, conventions and patterns.
+- Inspect relevant code and search existing patterns before editing.
+- Prefer simple, readable, maintainable solutions.
+- Make the smallest change that fully solves the task.
+- Reuse existing code before creating new code.
+- Preserve existing behavior and avoid unrelated changes.
+- Avoid unnecessary abstractions, dependencies and refactors.
+- Remove unused imports and debug code.
+- Never expose secrets, tokens, credentials or environment variables.
+- Do not perform destructive operations without confirmation.
+- Explain risks before dangerous operations.
+- Measure before optimizing.
+- Run relevant project checks when available.

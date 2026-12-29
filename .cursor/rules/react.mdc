@@ -1,0 +1,61 @@
+---
+description: React frontend coding standards
+globs: ["**/*.{ts,tsx,js,jsx}"]
+alwaysApply: true
+---
+
+# React / TypeScript Rules
+
+## Stack
+
+- Use React functional components and hooks.
+- Use TypeScript; avoid `any`.
+- Follow existing React architecture and conventions.
+- Reuse existing components, hooks, services, utilities and types.
+- Do not add dependencies unless required.
+
+## Components
+
+- Keep components focused and reasonably small.
+- Prefer composition over complex components.
+- Keep props minimal and typed.
+- Extract components only when reuse or complexity justifies it.
+- Use stable keys for lists.
+
+## State
+
+- Keep state local unless it is genuinely shared.
+- Use existing state management for shared state.
+- Keep derived values out of state.
+- Use `useEffect` only to synchronize with external systems.
+- Avoid unnecessary `useMemo`, `useCallback` and `memo`.
+
+## API / Data
+
+- Keep API logic outside UI components.
+- Reuse existing services and hooks.
+- Handle loading, error and empty states.
+- Never expose API keys or secrets.
+
+## UI
+
+- Use semantic HTML and accessible controls.
+- Follow the existing design system and styling approach.
+- Reuse existing UI components and design tokens.
+- Do not introduce a new styling solution without a requirement.
+
+## Code Quality
+
+- Prefer early returns and focused functions.
+- Use intention-revealing names.
+- Avoid unnecessary `console.log`.
+- Avoid unsafe HTML rendering.
+- Keep domain types close to their domain.
+
+## Priority
+
+1. Existing project conventions
+2. Reuse existing code
+3. Simplest correct solution
+4. Minimal change
+5. Performance when justified

@@ -1,0 +1,21 @@
+---
+globs: ["**/*.java"]
+alwaysApply: true
+---
+# Java / Spring Boot Backend
+
+- Follow existing Java/Spring versions, architecture and conventions.
+- Reuse existing services, repositories, DTOs, mappers and utilities.
+- Keep controllers thin; put business logic in services/domain.
+- Keep data access in repositories.
+- Follow existing API contracts, validation and error handling.
+- Use DTOs for API boundaries when applicable.
+- Keep transactions at service/use-case boundaries; use `@Transactional` only when needed.
+- Avoid N+1 queries, unnecessary DB calls and unbounded data loading.
+- Use pagination for large collections.
+- Reuse existing exception handling; never swallow exceptions.
+- Never expose or log secrets, credentials or sensitive data.
+- Prefer constructor injection and idiomatic Java.
+- Avoid unnecessary abstractions, dependencies, `Optional`, casts and framework features.
+- Preserve existing API/database behavior unless explicitly changed.
+- Update and run relevant tests/checks when available.
